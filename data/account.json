@@ -2,8 +2,75 @@
   "schema": 1,
   "mode": "PAPER_ONLY",
   "initial": 200000.0,
-  "cash": 183050.17,
-  "positions": {},
+  "cash": 586.37,
+  "positions": {
+    "002133": {
+      "code": "002133",
+      "name": "广宇集团",
+      "qty": 13600,
+      "buy_date": "2026-12-01",
+      "buy_price": 2.24,
+      "entry_cost": 30469.3,
+      "dividends": 0.0,
+      "last_price": 2.25,
+      "last_quote_date": "2026-12-01"
+    },
+    "002656": {
+      "code": "002656",
+      "name": "摩登大道",
+      "qty": 13300,
+      "buy_date": "2026-12-01",
+      "buy_price": 2.29,
+      "entry_cost": 30462.3,
+      "dividends": 0.0,
+      "last_price": 2.34,
+      "last_quote_date": "2026-12-01"
+    },
+    "002775": {
+      "code": "002775",
+      "name": "文科股份",
+      "qty": 12300,
+      "buy_date": "2026-12-01",
+      "buy_price": 2.46,
+      "entry_cost": 30263.3,
+      "dividends": 0.0,
+      "last_price": 2.43,
+      "last_quote_date": "2026-12-01"
+    },
+    "600159": {
+      "code": "600159",
+      "name": "大龙地产",
+      "qty": 14700,
+      "buy_date": "2026-12-01",
+      "buy_price": 2.07,
+      "entry_cost": 30434.3,
+      "dividends": 0.0,
+      "last_price": 2.09,
+      "last_quote_date": "2026-12-01"
+    },
+    "600303": {
+      "code": "600303",
+      "name": "曙光股份",
+      "qty": 12000,
+      "buy_date": "2026-12-01",
+      "buy_price": 2.53,
+      "entry_cost": 30365.3,
+      "dividends": 0.0,
+      "last_price": 2.65,
+      "last_quote_date": "2026-12-01"
+    },
+    "600448": {
+      "code": "600448",
+      "name": "华纺股份",
+      "qty": 12800,
+      "buy_date": "2026-12-01",
+      "buy_price": 2.38,
+      "entry_cost": 30469.3,
+      "dividends": 0.0,
+      "last_price": 2.37,
+      "last_quote_date": "2026-12-01"
+    }
+  },
   "orders": [
     {
       "id": "2026-10-29:B:002133:2026-10-28",
@@ -744,6 +811,120 @@
       "fill_basis": "closing_price_model",
       "buy_date": "2026-11-02",
       "pnl": -387.03
+    },
+    {
+      "id": "2026-12-01:B:002133:2026-11-30",
+      "date": "2026-12-01",
+      "code": "002133",
+      "name": "广宇集团",
+      "side": "B",
+      "qty": 13600,
+      "price": 2.24,
+      "value": 30464.0,
+      "commission": 5.0,
+      "stamp": 0.0,
+      "transfer": 0.3,
+      "dividend_tax": 0.0,
+      "signal_date": "2026-11-30",
+      "signal_price": 2.25,
+      "observed_at": "2026-12-01T18:04:31.442197+08:00",
+      "fill_basis": "opening_price_model",
+      "cycle": "MONTHLY_ORIGINAL"
+    },
+    {
+      "id": "2026-12-01:B:002656:2026-11-30",
+      "date": "2026-12-01",
+      "code": "002656",
+      "name": "摩登大道",
+      "side": "B",
+      "qty": 13300,
+      "price": 2.29,
+      "value": 30457.0,
+      "commission": 5.0,
+      "stamp": 0.0,
+      "transfer": 0.3,
+      "dividend_tax": 0.0,
+      "signal_date": "2026-11-30",
+      "signal_price": 2.31,
+      "observed_at": "2026-12-01T18:04:31.442197+08:00",
+      "fill_basis": "opening_price_model",
+      "cycle": "MONTHLY_ORIGINAL"
+    },
+    {
+      "id": "2026-12-01:B:002775:2026-11-30",
+      "date": "2026-12-01",
+      "code": "002775",
+      "name": "文科股份",
+      "side": "B",
+      "qty": 12300,
+      "price": 2.46,
+      "value": 30258.0,
+      "commission": 5.0,
+      "stamp": 0.0,
+      "transfer": 0.3,
+      "dividend_tax": 0.0,
+      "signal_date": "2026-11-30",
+      "signal_price": 2.46,
+      "observed_at": "2026-12-01T18:04:31.442197+08:00",
+      "fill_basis": "opening_price_model",
+      "cycle": "MONTHLY_ORIGINAL"
+    },
+    {
+      "id": "2026-12-01:B:600159:2026-11-30",
+      "date": "2026-12-01",
+      "code": "600159",
+      "name": "大龙地产",
+      "side": "B",
+      "qty": 14700,
+      "price": 2.07,
+      "value": 30429.0,
+      "commission": 5.0,
+      "stamp": 0.0,
+      "transfer": 0.3,
+      "dividend_tax": 0.0,
+      "signal_date": "2026-11-30",
+      "signal_price": 2.08,
+      "observed_at": "2026-12-01T18:04:31.442197+08:00",
+      "fill_basis": "opening_price_model",
+      "cycle": "MONTHLY_ORIGINAL"
+    },
+    {
+      "id": "2026-12-01:B:600303:2026-11-30",
+      "date": "2026-12-01",
+      "code": "600303",
+      "name": "曙光股份",
+      "side": "B",
+      "qty": 12000,
+      "price": 2.53,
+      "value": 30360.0,
+      "commission": 5.0,
+      "stamp": 0.0,
+      "transfer": 0.3,
+      "dividend_tax": 0.0,
+      "signal_date": "2026-11-30",
+      "signal_price": 2.54,
+      "observed_at": "2026-12-01T18:04:31.442197+08:00",
+      "fill_basis": "opening_price_model",
+      "cycle": "MONTHLY_ORIGINAL"
+    },
+    {
+      "id": "2026-12-01:B:600448:2026-11-30",
+      "date": "2026-12-01",
+      "code": "600448",
+      "name": "华纺股份",
+      "side": "B",
+      "qty": 12800,
+      "price": 2.38,
+      "value": 30464.0,
+      "commission": 5.0,
+      "stamp": 0.0,
+      "transfer": 0.3,
+      "dividend_tax": 0.0,
+      "signal_date": "2026-11-30",
+      "signal_price": 2.38,
+      "observed_at": "2026-12-01T18:04:31.442197+08:00",
+      "fill_basis": "opening_price_model",
+      "cycle": "MONTHLY_ORIGINAL"
     }
   ],
   "events": [],
@@ -789,7 +970,14 @@
     "2026-11-30:S:600159",
     "2026-11-30:S:600303",
     "2026-11-30:S:600448",
-    "2026-11-30:S:600807"
+    "2026-11-30:S:600807",
+    "2026-12-01:B:002133:2026-11-30",
+    "2026-12-01:B:002656:2026-11-30",
+    "2026-12-01:B:002775:2026-11-30",
+    "2026-12-01:B:600159:2026-11-30",
+    "2026-12-01:B:600303:2026-11-30",
+    "2026-12-01:B:600448:2026-11-30",
+    "2026-12-01:ENTRY:2026-11-30"
   ],
   "pending_exits": [],
   "pending_entry": {
@@ -888,7 +1076,7 @@
       }
     ],
     "cycle": "MONTHLY_ORIGINAL",
-    "attempted": false
+    "attempted": true
   },
   "nav": [
     {
@@ -1130,6 +1318,16 @@
       "return_pct": -8.4749,
       "holdings": 0,
       "stale_codes": []
+    },
+    {
+      "date": "2026-12-01",
+      "observed_at": "2026-12-01T18:04:31.442197+08:00",
+      "cash": 586.37,
+      "market_value": 184470.0,
+      "equity": 185056.37,
+      "return_pct": -7.4718,
+      "holdings": 6,
+      "stale_codes": []
     }
   ],
   "corporate_done": [
@@ -1156,7 +1354,8 @@
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
   ],
   "started": "2026-10-28",
   "startup_buy": "2026-10-29",

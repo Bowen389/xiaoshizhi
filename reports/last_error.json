@@ -1,5 +1,0 @@
-{
-  "observed_at": "2026-12-10T12:02:05.501352+08:00",
-  "error": "尚未收盘，不能封存收盘信号或按收盘价卖出",
-  "status": "FAILED_NO_ACCOUNT_COMMIT"
-}

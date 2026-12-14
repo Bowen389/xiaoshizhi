@@ -1,143 +1,164 @@
 {
-  "input_file": "data/inputs/2026-12-11_ac41134690f0_universe.csv",
-  "date": "2026-12-11",
-  "observed_at": "2026-12-11T23:07:01.114685+08:00",
-  "universe_source_date": "2026-12-11",
-  "universe_count": 3194,
-  "valid_rank_count": 3194,
-  "universe_sha256": "ac41134690f091adda65438cfa84c7d6346d91188d1e42173961312b174596e3",
+  "input_file": "data/inputs/2026-12-14_f96385554220_universe.csv",
+  "date": "2026-12-14",
+  "observed_at": "2026-12-14T18:32:26.292941+08:00",
+  "universe_source_date": "2026-12-14",
+  "universe_count": 3193,
+  "valid_rank_count": 3193,
+  "universe_sha256": "f9638555422098afbacad91f2b3a5416d31182106d13e65b5c582e4579fb3671",
   "candidates": [
     {
       "code": "002133",
       "name": "广宇集团",
       "price": 2.29,
-      "prev": 2.27,
-      "open": 2.25,
-      "volume": 14216700.0,
-      "timestamp": "20261211161427",
-      "high": 2.31,
-      "low": 2.22,
+      "prev": 2.29,
+      "open": 2.31,
+      "volume": 9733200.0,
+      "timestamp": "20261214161424",
+      "high": 2.32,
+      "low": 2.25,
       "cap": 1773000000.0,
-      "upper": 2.5,
-      "lower": 2.04,
+      "upper": 2.52,
+      "lower": 2.06,
       "listed_date": "2007-04-27"
+    },
+    {
+      "code": "002495",
+      "name": "佳隆股份",
+      "price": 2.01,
+      "prev": 2.0,
+      "open": 2.0,
+      "volume": 28758500.0,
+      "timestamp": "20261214161418",
+      "high": 2.05,
+      "low": 1.98,
+      "cap": 1880999999.9999998,
+      "upper": 2.2,
+      "lower": 1.8,
+      "listed_date": "2010-11-02"
     },
     {
       "code": "002535",
       "name": "林州重机",
-      "price": 2.21,
-      "prev": 2.18,
-      "open": 2.13,
-      "volume": 34865900.0,
-      "timestamp": "20261211161430",
-      "high": 2.22,
-      "low": 2.11,
-      "cap": 1772000000.0,
-      "upper": 2.4,
-      "lower": 1.96,
+      "price": 2.23,
+      "prev": 2.21,
+      "open": 2.24,
+      "volume": 32020600.0,
+      "timestamp": "20261214161439",
+      "high": 2.29,
+      "low": 2.2,
+      "cap": 1788000000.0,
+      "upper": 2.43,
+      "lower": 1.99,
       "listed_date": "2011-01-11"
     },
     {
       "code": "002656",
       "name": "摩登大道",
-      "price": 2.26,
-      "prev": 2.23,
-      "open": 2.21,
-      "volume": 11463900.0,
-      "timestamp": "20261211161430",
-      "high": 2.27,
-      "low": 2.18,
-      "cap": 1610000000.0000002,
-      "upper": 2.45,
-      "lower": 2.01,
+      "price": 2.25,
+      "prev": 2.26,
+      "open": 2.27,
+      "volume": 12059000.0,
+      "timestamp": "20261214161430",
+      "high": 2.3,
+      "low": 2.24,
+      "cap": 1603000000.0,
+      "upper": 2.49,
+      "lower": 2.03,
       "listed_date": "2012-02-28"
     },
     {
       "code": "002775",
       "name": "文科股份",
-      "price": 2.42,
-      "prev": 2.41,
-      "open": 2.37,
-      "volume": 8642600.0,
-      "timestamp": "20261211161415",
-      "high": 2.45,
-      "low": 2.34,
-      "cap": 1592000000.0,
-      "upper": 2.65,
-      "lower": 2.17,
+      "price": 2.45,
+      "prev": 2.42,
+      "open": 2.45,
+      "volume": 8778500.0,
+      "timestamp": "20261214161457",
+      "high": 2.47,
+      "low": 2.39,
+      "cap": 1612000000.0,
+      "upper": 2.66,
+      "lower": 2.18,
       "listed_date": "2015-06-29"
     },
     {
       "code": "600159",
       "name": "大龙地产",
       "price": 2.13,
-      "prev": 2.11,
-      "open": 2.08,
-      "volume": 14096700.0,
-      "timestamp": "20261211161458",
-      "high": 2.13,
-      "low": 2.06,
+      "prev": 2.13,
+      "open": 2.15,
+      "volume": 14640800.0,
+      "timestamp": "20261214161457",
+      "high": 2.17,
+      "low": 2.09,
       "cap": 1768000000.0,
-      "upper": 2.32,
-      "lower": 1.9,
+      "upper": 2.34,
+      "lower": 1.92,
       "listed_date": "1998-05-26"
     },
     {
       "code": "600303",
       "name": "曙光股份",
-      "price": 2.33,
-      "prev": 2.3,
-      "open": 2.26,
-      "volume": 18331100.0,
-      "timestamp": "20261211161454",
-      "high": 2.33,
-      "low": 2.24,
-      "cap": 1593000000.0,
-      "upper": 2.53,
-      "lower": 2.07,
+      "price": 2.35,
+      "prev": 2.33,
+      "open": 2.37,
+      "volume": 17541700.0,
+      "timestamp": "20261214161453",
+      "high": 2.38,
+      "low": 2.31,
+      "cap": 1605999999.9999998,
+      "upper": 2.56,
+      "lower": 2.1,
       "listed_date": "2000-12-26"
     },
     {
       "code": "600448",
       "name": "华纺股份",
-      "price": 2.41,
-      "prev": 2.34,
-      "open": 2.29,
-      "volume": 26072200.0,
-      "timestamp": "20261211161453",
-      "high": 2.41,
-      "low": 2.28,
-      "cap": 1518000000.0,
-      "upper": 2.57,
-      "lower": 2.11,
+      "price": 2.42,
+      "prev": 2.41,
+      "open": 2.42,
+      "volume": 21187200.0,
+      "timestamp": "20261214161452",
+      "high": 2.45,
+      "low": 2.37,
+      "cap": 1524000000.0,
+      "upper": 2.65,
+      "lower": 2.17,
       "listed_date": "2001-09-03"
     },
     {
       "code": "600807",
       "name": "济高发展",
-      "price": 2.17,
-      "prev": 2.14,
-      "open": 2.12,
-      "volume": 14026700.0,
-      "timestamp": "20261211161449",
-      "high": 2.18,
-      "low": 2.1,
-      "cap": 1920000000.0,
-      "upper": 2.35,
-      "lower": 1.93,
+      "price": 2.21,
+      "prev": 2.17,
+      "open": 2.18,
+      "volume": 12478000.0,
+      "timestamp": "20261214161443",
+      "high": 2.24,
+      "low": 2.16,
+      "cap": 1955000000.0,
+      "upper": 2.39,
+      "lower": 1.95,
       "listed_date": "1994-01-03"
+    },
+    {
+      "code": "600831",
+      "name": "广电网络",
+      "price": 2.64,
+      "prev": 2.7,
+      "open": 2.7,
+      "volume": 13516200.0,
+      "timestamp": "20261214161455",
+      "high": 2.72,
+      "low": 2.6,
+      "cap": 1877000000.0,
+      "upper": 2.97,
+      "lower": 2.43,
+      "listed_date": "1994-02-24"
     }
   ],
   "excluded": [
-    {
-      "code": "002717",
-      "name": "*ST岭南",
-      "reasons": [
-        "价格不大于2元",
-        "当前ST",
-        "停牌或非当日行情"
-      ]
-    },
     {
       "code": "603359",
       "name": "*ST东珠",
@@ -219,14 +240,6 @@
       ]
     },
     {
-      "code": "002306",
-      "name": "ST云网",
-      "reasons": [
-        "价格不大于2元",
-        "当前ST"
-      ]
-    },
-    {
       "code": "002630",
       "name": "*ST华西",
       "reasons": [
@@ -235,8 +248,8 @@
       ]
     },
     {
-      "code": "002726",
-      "name": "ST龙大",
+      "code": "002306",
+      "name": "ST云网",
       "reasons": [
         "价格不大于2元",
         "当前ST"
@@ -289,6 +302,14 @@
       ]
     },
     {
+      "code": "002514",
+      "name": "*ST宝馨",
+      "reasons": [
+        "价格不大于2元",
+        "当前ST"
+      ]
+    },
+    {
       "code": "002622",
       "name": "皓宸医疗",
       "reasons": [
@@ -299,27 +320,12 @@
       "code": "000820",
       "name": "ST节能",
       "reasons": [
-        "价格不大于2元",
         "当前ST"
-      ]
-    },
-    {
-      "code": "002495",
-      "name": "佳隆股份",
-      "reasons": [
-        "价格不大于2元"
       ]
     },
     {
       "code": "600965",
       "name": "*ST福成",
-      "reasons": [
-        "当前ST"
-      ]
-    },
-    {
-      "code": "002514",
-      "name": "*ST宝馨",
       "reasons": [
         "当前ST"
       ]

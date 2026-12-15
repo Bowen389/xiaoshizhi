@@ -12,7 +12,7 @@
       "buy_price": 2.24,
       "entry_cost": 30469.3,
       "dividends": 0.0,
-      "last_price": 2.27,
+      "last_price": 2.52,
       "last_quote_date": "2026-12-15"
     },
     "002656": {
@@ -23,7 +23,7 @@
       "buy_price": 2.29,
       "entry_cost": 30462.3,
       "dividends": 0.0,
-      "last_price": 2.24,
+      "last_price": 2.25,
       "last_quote_date": "2026-12-15"
     },
     "002775": {
@@ -45,7 +45,7 @@
       "buy_price": 2.07,
       "entry_cost": 30434.3,
       "dividends": 0.0,
-      "last_price": 2.12,
+      "last_price": 2.11,
       "last_quote_date": "2026-12-15"
     },
     "600303": {
@@ -67,7 +67,7 @@
       "buy_price": 2.38,
       "entry_cost": 30469.3,
       "dividends": 0.0,
-      "last_price": 2.36,
+      "last_price": 2.37,
       "last_quote_date": "2026-12-15"
     }
   },
@@ -1421,11 +1421,11 @@
     },
     {
       "date": "2026-12-15",
-      "observed_at": "2026-12-15T10:52:08.586185+08:00",
+      "observed_at": "2026-12-15T15:18:42.805672+08:00",
       "cash": 586.37,
-      "market_value": 179636.0,
-      "equity": 180222.37,
-      "return_pct": -9.8888,
+      "market_value": 183150.0,
+      "equity": 183736.37,
+      "return_pct": -8.1318,
       "holdings": 6,
       "stale_codes": []
     }

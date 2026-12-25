@@ -12,8 +12,8 @@
       "buy_price": 2.24,
       "entry_cost": 30469.3,
       "dividends": 0.0,
-      "last_price": 2.13,
-      "last_quote_date": "2026-12-24"
+      "last_price": 2.03,
+      "last_quote_date": "2026-12-25"
     },
     "002656": {
       "code": "002656",
@@ -23,8 +23,8 @@
       "buy_price": 2.29,
       "entry_cost": 30462.3,
       "dividends": 0.0,
-      "last_price": 2.07,
-      "last_quote_date": "2026-12-24"
+      "last_price": 1.93,
+      "last_quote_date": "2026-12-25"
     },
     "002775": {
       "code": "002775",
@@ -34,8 +34,8 @@
       "buy_price": 2.46,
       "entry_cost": 30263.3,
       "dividends": 0.0,
-      "last_price": 2.13,
-      "last_quote_date": "2026-12-24"
+      "last_price": 1.98,
+      "last_quote_date": "2026-12-25"
     },
     "600159": {
       "code": "600159",
@@ -45,8 +45,8 @@
       "buy_price": 2.07,
       "entry_cost": 30434.3,
       "dividends": 0.0,
-      "last_price": 1.88,
-      "last_quote_date": "2026-12-24"
+      "last_price": 1.79,
+      "last_quote_date": "2026-12-25"
     },
     "600303": {
       "code": "600303",
@@ -56,8 +56,8 @@
       "buy_price": 2.53,
       "entry_cost": 30365.3,
       "dividends": 0.0,
-      "last_price": 2.24,
-      "last_quote_date": "2026-12-24"
+      "last_price": 2.1,
+      "last_quote_date": "2026-12-25"
     },
     "600448": {
       "code": "600448",
@@ -67,8 +67,8 @@
       "buy_price": 2.38,
       "entry_cost": 30469.3,
       "dividends": 0.0,
-      "last_price": 2.16,
-      "last_quote_date": "2026-12-24"
+      "last_price": 2.03,
+      "last_quote_date": "2026-12-25"
     }
   },
   "orders": [
@@ -1498,6 +1498,16 @@
       "return_pct": -17.2758,
       "holdings": 6,
       "stale_codes": []
+    },
+    {
+      "date": "2026-12-25",
+      "observed_at": "2026-12-25T15:40:19.680674+08:00",
+      "cash": 586.37,
+      "market_value": 155128.0,
+      "equity": 155714.37,
+      "return_pct": -22.1428,
+      "holdings": 6,
+      "stale_codes": []
     }
   ],
   "corporate_done": [
@@ -1542,7 +1552,8 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
   ],
   "started": "2026-10-28",
   "startup_buy": "2026-10-29",

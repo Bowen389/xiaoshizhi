@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-29T01:18:11.511727+08:00",
+  "observed_at": "2026-12-29T03:35:58.536346+08:00",
   "error": "尚未开盘，不能创建当日开盘价模拟成交",
   "status": "FAILED_NO_ACCOUNT_COMMIT"
 }
